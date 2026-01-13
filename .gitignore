@@ -1,0 +1,25 @@
+# Server
+server/serviceAccountKey.json
+server/.env
+server/node_modules/
+server/uploads/
+
+# Client (if not already in client/.gitignore)
+client/node_modules/
+client/.env
+client/dist/
+
+# General
+.DS_Store
+*.log
+.env.local
+
+.md 
+# Local environment variables file
+.env
+
+CHARTS_FIX_SUMMARY.md
+*.md
+
+# Ignore Google Service Account Key file
+server/google-service-account.json
